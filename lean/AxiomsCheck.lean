@@ -1,0 +1,9 @@
+import Mathlib
+import FourthOrderL2Nash
+
+#print axioms FourthOrderL2Nash.finite_sum_peak_lower_bound
+#print axioms FourthOrderL2Nash.nonterminal_peak_impossible
+#print axioms FourthOrderL2Nash.residual_mass_exclusion
+#print axioms FourthOrderL2Nash.two_site_branch_unique
+#print axioms FourthOrderL2Nash.nash4_singleton_regime
+#print axioms FourthOrderL2Nash.nash4_two_site_regime

@@ -1,0 +1,17 @@
+FMA=0 (objdump -d cert_O2)
+-O0 == -O2 == UBSan (sha256=f65674f6f9b4005d3a9d9ed18f932c739a3c98ba4133c7c0718f1a2f8aa499e7)
+EXACT EXCLUSION CONSTANTS (lam0=39/10):
+  l1_cap = 49/39
+  q_max  = 19/160
+  2p-q   > 269/160 (> 1)
+  margin = 57/160 (> 0)
+TWO-SITE BRANCH ROOT BRACKETS (0 < t < 1/5):
+  lam=39/10: t in [483/20480, 1933/81920], g_upper=53907901604322319/11004284862259075 < 1+lam=49/10
+  lam=79/20: t in [993/81920, 497/40960], g_upper=870951471567377993/175960629481529925 < 1+lam=99/20
+  lam=399/100: t in [203/81920, 51/20480], g_upper=627039960620521309/125659602880671625 < 1+lam=499/100
+PASS: exact rational inequalities, 41-point Phi sample check, root brackets, and N=3..10 checks verified (FMA=0).
+SELFTEST OK: mutant SABOTAGE_CUTOFF_38 rejected (rc=3)
+SELFTEST OK: mutant SABOTAGE_WRONG_PHI rejected (rc=7)
+SELFTEST OK: mutant SABOTAGE_SQRT_BOUND rejected (rc=8)
+SELFTEST OK: mutant SABOTAGE_NONTERMINAL rejected (rc=6)
+SELFTEST PASS: unsabotaged control accepted (rc=0) and 4/4 sabotaged mutants rejected.

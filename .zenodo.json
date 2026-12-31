@@ -1,0 +1,31 @@
+{
+  "title": "Exact Terminal Support Transition for a Clamped Discrete Fourth-Order L2-L1-H2 Nash Inequality",
+  "version": "1.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mik-tf/discrete-fourth-order-l2-nash-transition",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ],
+  "description": "<p>For every integer N &gt;= 3 and real sequence u = (u_2, ..., u_N) extended by clamped left boundary conditions u_0 = u_1 = 0, we determine the sharp constant C_N(lambda) and all unit-sphere extremizers in the discrete fourth-order L2-L1-H2 Nash inequality ‖u‖_2^2 &lt;= C_N(lambda)(E_2(u) + lambda ‖u‖_2 ‖u‖_1) across the N-independent regime lambda &gt;= 39/10. At lambda = 4 the unique extremizers transition sharply from the terminal singleton +/- e_N (with C_N(lambda) = 1/(1 + lambda) for lambda &gt;= 4) to the positive-pair terminal profile +/- (t e_{N-1} + e_N)/sqrt(1 + t^2) on {N - 1, N} for lambda in [39/10, 4), governed by an explicit strictly monotone stationary curve. All six main theorems are formalized with zero sorrys in Lean 4, certified in zero-libm exact rational C99 arithmetic, and verified to 50 digits alongside 14,100 random signed trials.</p>",
+  "creators": [
+    {
+      "name": "Perreault, Michaël",
+      "orcid": "0009-0003-0017-7658",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "discrete Nash inequality",
+    "fourth-order bending energy",
+    "Gagliardo-Nirenberg inequality",
+    "clamped boundary conditions",
+    "sharp constants",
+    "finite differences"
+  ],
+  "language": "eng"
+}

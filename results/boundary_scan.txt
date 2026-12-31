@@ -1,0 +1,25 @@
+# Boundary-Hypothesis Scan (MT-425)
+
+Paper: discrete-fourth-order-l2-nash-transition
+Date: 2026-12-30
+
+## Theorem, Lemma, and Scope Boundary Checks
+
+1. Dimension boundary N >= 3:
+   - N = 2 leaves only one free coordinate u_2 (with u_0 = u_1 = 0 clamped), so the two-site support {N-1, N} collapses to the single site {2} and Theorem 2 does not apply; N >= 3 is necessary for a two-site transition.
+   - Tested N in {3,4,5,6,8,12,20} (12,600 base signed trials updating min_ratio) and N in {4,5,6,8,10} (1,500 localized-tail trials, 14,100 total) plus N = 3..10 multi-start optimization: 0 violations, max_diff <= 5.56e-17 (max 2^-54 = 5.5511...e-17), max_tail_mass = 0.00e+00.
+
+2. Upper transition boundary lambda = 4:
+   - Theorem 1 holds for all lambda >= 4 with C_N(lambda) = 1/(1 + lambda) uniquely attained by +- e_N.
+   - At lambda = 3.99 < 4, C_N(3.99) = 0.200401301120614557 > 1/4.99 = 0.2004008016032064, with t*(3.99) = 0.002484544566300906 > 0, confirming sharpness of the threshold lambda = 4.
+
+3. Lower cutoff boundary lambda = 39/10:
+   - At lambda = 39/10, q <= 19/160 = 0.11875 and the residual margin 39/10 - 2 - 13*(19/160) = 57/160 = 0.35625 > 0. Note 39/10 is a convenient rational cutoff of this explicit bound rather than a sharp transition (the same estimate remains positive slightly below 3.9, e.g. 307/1600 at 3.89).
+   - Sabotage control SABOTAGE_CUTOFF_38 (lowering cutoff to 38/10) yields margin -103/80 = -1.2875 < 0 and is rejected (rc=3) by the C99 certifier.
+   - Below 39/10 (for N >= 4), local first-order KKT analysis gives the third-site instability threshold lambda_3 ~ 0.84642254; numerical probes match the two-site cost at sampled values >= 1.00 and find 3-site numerical candidates on {N-2, N-1, N} at lambda = 0.50 (N = 6: J_opt = 0.79531735 < J_twoSite = 0.82141997; N = 8: J_opt = 0.79531735, ||u||_2 = 1).
+
+4. Sign and boundary conditions:
+   - Clamped left boundary conditions u_0 = u_1 = 0 are used throughout. Restricting to the two-site terminal family u_{<= N-2} = 0 with aligned nonzero entries u_{N-1} u_N > 0, flipping the sign of either terminal coordinate raises the raw bending energy E_2 by 8 |u_{N-1}| |u_N| > 0 and the normalized quotient by 8 |u_{N-1}| |u_N| / (u_{N-1}^2 + u_N^2) > 0 while leaving ||u||_1 and ||u||_2 invariant. Conversely, sign changes on earlier coordinates can either raise or lower E_2(u).
+   - All 14,100 random signed, alternating, sparse, and localized-tail trials satisfy ||u||_2^2 <= C_N(lambda)(E_2(u) + lambda ||u||_2 ||u||_1) with zero violations.
+
+Result: PASS (all theorem premises and boundary exclusions verified).

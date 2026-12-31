@@ -1,0 +1,37 @@
+=== 1. SYMBOLIC & EXACT RATIONAL CHECKS ===
+  SymPy identities: dg/dt and dPhi/dt exact match (0 residual).
+  Exact Fraction margins: l1_cap=49/39, loc_sq=71261/76050 < 1, q_max=19/160, 2p-q>269/160, margin=57/160 > 0.
+
+=== 2. 50-DIGIT MPMATH BRANCH & THRESHOLD CHECKS ===
+  Phi(1/5) = 2.7456258919345764469 < 3.9
+  3rd-site local instability threshold: t_3 = 0.362541391182313, lam_3 = 0.846422539874085
+  lam=3.90: t*=0.023589004417412866, C_N=0.204131294537933766, 1/C_N=4.89880790823167865
+  lam=3.95: t*=0.0121294975062333313, C_N=0.202032650039460962, 1/C_N=4.94969501120081469
+  lam=3.99: t*=0.002484544566300906, C_N=0.200401301120614557, 1/C_N=4.98998756199758834
+  lam=4.00: t*=0.0, C_N=0.2, 1/C_N=5.0
+  lam=4.01: t*=0.0, C_N=0.199600798403193613, 1/C_N=5.01
+
+=== 3. PURE-NUMPY MULTI-START SIGNED OPTIMIZATION (N = 3..10) ===
+  lam=3.90: max_diff(N=3..10)=2.78e-17, max_tail_mass=0.00e+00
+  lam=3.95: max_diff(N=3..10)=0.00e+00, max_tail_mass=0.00e+00
+  lam=3.99: max_diff(N=3..10)=5.55e-17, max_tail_mass=0.00e+00
+  lam=4.00: max_diff(N=3..10)=0.00e+00, max_tail_mass=0.00e+00
+  lam=4.01: max_diff(N=3..10)=0.00e+00, max_tail_mass=0.00e+00
+
+=== 4. 14,100 RANDOM SIGNED ADVERSARIAL CHECKS & RESIDUAL BOUND ===
+  Random signed trials: 14100, violations=0, min(J/J_min)=1.000000000000
+  Localized residual bound checks (J <= 1+lam, r>0): 280, min_gap=5.003928e-07
+
+=== 5. SUB-THRESHOLD PROBE (lambda < 3.9 DOWN TO 0.50) ===
+  N=3 lam=3.50: J_opt=4.47445468, J_twoSite=4.47445468, supp=[2, 3]
+  N=3 lam=2.00: J_opt=2.71729232, J_twoSite=2.71729232, supp=[2, 3]
+  N=3 lam=1.00: J_opt=1.46350024, J_twoSite=1.46350024, supp=[2, 3]
+  N=3 lam=0.50: J_opt=0.82141997, J_twoSite=0.82141997, supp=[2, 3]
+  N=6 lam=3.50: J_opt=4.47445468, J_twoSite=4.47445468, supp=[5, 6]
+  N=6 lam=2.00: J_opt=2.71729232, J_twoSite=2.71729232, supp=[5, 6]
+  N=6 lam=1.00: J_opt=1.46350024, J_twoSite=1.46350024, supp=[5, 6]
+  N=6 lam=0.50: J_opt=0.79531735, J_twoSite=0.82141997, supp=[4, 5, 6]
+  N=8 lam=0.50: J_opt=0.79531735, J_twoSite=0.82141997, supp=[6, 7, 8]
+  N=8 lam=0.50 unit_u=[0.000000, 0.000000, 0.000000, 0.000000, 0.101204, 0.427763, 0.898207], ||u||_2=1.000000000000
+
+ALL PYTHON VERIFICATION CHECKS PASSED (0 VIOLATIONS).
