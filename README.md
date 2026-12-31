@@ -2,7 +2,9 @@
 
 Michaël Perreault, ORCID [0009-0003-0017-7658](https://orcid.org/0009-0003-0017-7658), Independent researcher.
 
-Version 1.0, 2026-12-30. (DOI to be added)
+Version 1.0.1, 2026-12-31. (DOI: [10.5281/zenodo.25822628](https://doi.org/10.5281/zenodo.25822628))
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25822628.svg)](https://doi.org/10.5281/zenodo.25822628)
 
 For every integer $N \ge 3$ and every nonzero real sequence $u = (u_2, \dots, u_N) \in \mathbb{R}^{N-1}$ extended by clamped left boundary conditions $u_0 = u_1 = 0$, we determine the exact $N$-independent sharp constant $C_N(\lambda)$ and all unit-sphere extremizers in the normalized fourth-order Nash inequality
 $$\|u\|_2^2 \le C_N(\lambda)\bigl(E_2(u) + \lambda \|u\|_2 \|u\|_1\bigr), \qquad E_2(u) := \sum_{j=2}^N (u_j - 2 u_{j-1} + u_{j-2})^2,$$
@@ -42,7 +44,7 @@ The Lean 4 library `FourthOrderL2Nash` formalizes six core theorem statements (`
 
 ## Cite as
 
-Michaël Perreault, *Exact Terminal Support Transition for a Clamped Discrete Fourth-Order L2-L1-H2 Nash Inequality*, research paper, version 1.0, 2026. See `CITATION.cff`.
+Michaël Perreault, *Exact Terminal Support Transition for a Clamped Discrete Fourth-Order L2-L1-H2 Nash Inequality*, research paper, version 1.0.1, 2026. See `CITATION.cff`.
 
 ## Licenses
 

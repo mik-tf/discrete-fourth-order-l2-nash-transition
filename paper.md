@@ -2,7 +2,7 @@
 title: "Exact Terminal Support Transition for a Clamped Discrete Fourth-Order L2-L1-H2 Nash Inequality"
 description: "For N >= 3 and clamped sequences u_0 = u_1 = 0, we determine the exact N-independent sharp constant and unit-sphere extremizers of the discrete fourth-order L2-L1-H2 Nash inequality for lambda >= 39/10, proving a sharp transition at lambda = 4 and formalizing six main theorems in Lean 4 alongside exact rational C99 and numerical checks."
 author: "Michaël Perreault"
-date: "2026-12-30"
+date: "2026-12-31"
 format: "article"
 mainfont: "Latin Modern Roman"
 mainfontoptions: "SmallCapsFont=Latin Modern Roman Caps"
@@ -29,7 +29,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **MSC 2020.** 26D15 (primary); 39A12, 46E35, 49R05 (secondary).
 
-*Version 1.0, 2026-12-30. Research paper. The text is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
+*Version 1.0.1, 2026-12-31. DOI: [10.5281/zenodo.25822628](https://doi.org/10.5281/zenodo.25822628). Research paper. The text is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
 
 ```{=latex}
 \newtheorem{proposition}[theorem]{Proposition}
@@ -294,7 +294,7 @@ These results cover clamped finite chains of length $N \ge 3$ and penalty parame
 
 # Code and data {#sec.code}
 
-The code and data are archived at https://github.com/mik-tf/discrete-fourth-order-l2-nash-transition; the archived DOI is added in version 1.0.1.
+The code and data are archived at https://github.com/mik-tf/discrete-fourth-order-l2-nash-transition (DOI: 10.5281/zenodo.25822628).
 
 All verification artifacts can be reproduced from the repository root:
 

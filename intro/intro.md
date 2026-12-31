@@ -2,7 +2,7 @@
 title: "Why Only the Tip Moves: A Sharp Bending Transition on Discrete Chains"
 description: "A plain-language introduction to a sharp threshold in discrete bending inequalities: when a length-one penalty exceeds four, a clamped elastic chain concentrates all optimal motion at its free endpoint, and just below four it spreads cleanly across only the final two sites."
 author: "Michaël Perreault"
-date: "2026-12-30"
+date: "2026-12-31"
 format: "article"
 mainfont: "Latin Modern Roman"
 mainfontoptions: "SmallCapsFont=Latin Modern Roman Caps"
@@ -25,7 +25,7 @@ header_title: "Why only the tip moves"
 
 **Keywords.** discrete Nash inequality; bending energy; clamped chains; sharp constants; support transition.
 
-*Version 1.0, 2026-12-30. This text is licensed under CC BY 4.0.*
+*Version 1.0.1, 2026-12-31. DOI: [10.5281/zenodo.25822628](https://doi.org/10.5281/zenodo.25822628). This text is licensed under CC BY 4.0.*
 
 # A clamped chain and two competing costs {#sec.chain}
 
